@@ -34,6 +34,8 @@
     }
   },
   "effortLevel": "xhigh",
+  "autoCompactWindow": 1000000,
+  "idleCompaction": false,
   "modelSettings": {
     "claude-fable-5-1": {
       "effortLevel": "medium"
