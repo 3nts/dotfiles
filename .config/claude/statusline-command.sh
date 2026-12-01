@@ -12,15 +12,13 @@ readarray -t parts < <(jq -r '
         end
       end;
 
-    # Context warning on ABSOLUTE input tokens, window-independent.
-    # Context rot tracks token count, not % of the window, so a % tripwire
-    # on a 1M window fires ~10x too late. Single threshold, tunable; rot
-    # onset is roughly 50K-130K and is model-dependent (cf. RULER).
+    # Absolute input tokens, not % of window. Red = finish or hand off; a
+    # judgement call for 1M-window models, not a measured limit (Dec 2026).
     def ctx:
       if . == null then empty
       else (.total_input_tokens // 0) as $t
       | (($t / 1000) | round) as $k
-      | if $t >= 120000
+      | if $t >= 250000
         then "\u001b[38;5;167mctx:\($k)K\u001b[0m"
         else "ctx:\($k)K"
         end
