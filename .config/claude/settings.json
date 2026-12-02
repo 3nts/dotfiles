@@ -10,7 +10,6 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "fable",
   "statusLine": {
     "type": "command",
     "command": "~/.config/claude/statusline-command.sh"
