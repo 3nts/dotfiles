@@ -50,7 +50,6 @@
   },
   "skipWorkflowUsageWarning": true,
   "theme": "auto",
-  "voiceEnabled": true,
   "hooks": {
     "SessionStart": [
       {
