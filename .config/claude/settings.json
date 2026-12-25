@@ -32,14 +32,13 @@
       }
     }
   },
-  "effortLevel": "xhigh",
   "autoCompactWindow": 1000000,
   "idleCompaction": false,
   "modelSettings": {
-    "claude-fable-5-1": {
+    "claude-fable-5-2": {
       "effortLevel": "medium"
     },
-    "claude-opus-5": {
+    "claude-opus-5-6": {
       "effortLevel": "high"
     }
   },
